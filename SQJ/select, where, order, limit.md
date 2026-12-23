@@ -1,5 +1,5 @@
 # Конспект: SQL — выборка данных (SELECT, WHERE, ORDER BY, LIMIT)
-
+https://sqlbolt.com/lesson/select_queries_review
 ## 1. Базовый запрос
 
 ```sql

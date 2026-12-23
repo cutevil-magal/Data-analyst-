@@ -70,6 +70,7 @@ LIMIT num_limit OFFSET num_offset;
 ---
 
 ## Практика (таблица `cities`)
+<img width="847" height="323" alt="image" src="https://github.com/user-attachments/assets/102b99ff-9222-412c-a414-b5f69949727d" />
 
 **1. Канадские города и население**
 ```sql
